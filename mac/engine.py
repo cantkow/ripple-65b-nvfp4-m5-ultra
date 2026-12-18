@@ -13,7 +13,7 @@ XGRAMMAR_COMMIT = "97787376faee5ed8466cfad57c99855e4ce2f6aa"
 XGRAMMAR_REPO = "https://github.com/mlc-ai/xgrammar"
 
 # where tensorfold_sha lives
-TENSORFOLD_REPO = "https://github.com/BobClawblaw/TensorFold"
+TENSORFOLD_REPO = "https://github.com/cantkow/TensorFold"
 TENSORFOLD_BRANCH = "ripple-dflash2"
 
 

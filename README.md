@@ -13,7 +13,7 @@ The engine's `ricursive` family is proposed to TensorFold as
 [PR #2231](https://github.com/ashhart/TensorFold/pull/2231), and the drafter as
 [PR #2260](https://github.com/ashhart/TensorFold/pull/2260) on top of it; neither is on TensorFold's main yet. This
 recipe builds #2260's head, commit `904eb81d` (the `ripple-dflash2` branch of
-[BobClawblaw/TensorFold](https://github.com/BobClawblaw/TensorFold)).
+[cantkow/TensorFold](https://github.com/cantkow/TensorFold)).
 
 ## Quick start
 
@@ -67,7 +67,7 @@ On one M5 Ultra (256 GB, macOS 27), checkpoint revision 99eea447, drafter revisi
 on the drafter's code (#2260, the same code as `904eb81d`); the plain checks below are on
 #2231's family code, which #2260 leaves bit-identical (53 of 53 replies, same speed). The full account, with the bf16
 release's numbers, is the engine's
-[recipe page](https://github.com/BobClawblaw/TensorFold/blob/ripple-dflash2/docs/recipes/ripple-65b-metal.md).
+[recipe page](https://github.com/cantkow/TensorFold/blob/ripple-dflash2/docs/recipes/ripple-65b-metal.md).
 
 - **Exactness.** Against a float64 run of the same checkpoint (`tools/zig/ricursive_reference.py`), over 2,586
   teacher-forced positions: mean KL 0.0007 for prompt chunks and 0.0011 for decode windows. Prompt chunks of 2,048,
